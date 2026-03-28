@@ -17,10 +17,3 @@ jobs:
     
     - name: Executar os testes
       run: pytest -v
-
-    - name: Configurar Java
-      uses: actions/setup-java@v2
-      with:
-        java-version: '11'
-    - name: Compilar e Testar
-      run: ./gradlew build

@@ -1,0 +1,26 @@
+name: CI - Testes Automatizados
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout do código
+      uses: actions/checkout@v4
+
+    - name: Instalar dependencias
+      run: 
+        pip install pytest
+        pip install allure-pytest
+    
+    - name: Executar os testes
+      run: pytest -v
+
+    - name: Configurar Java
+      uses: actions/setup-java@v2
+      with:
+        java-version: '11'
+    - name: Compilar e Testar
+      run: ./gradlew build

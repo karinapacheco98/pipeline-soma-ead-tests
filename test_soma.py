@@ -17,4 +17,4 @@ def test_soma_maior_positivo():
     assert soma(-5, 10) == 5
 
 def test_erro():
-    assert soma(2,3) == 5
+    assert soma(2,3) == 3

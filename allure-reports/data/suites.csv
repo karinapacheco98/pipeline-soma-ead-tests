@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","0","test_soma_positiva","","2026-03-26","passed","2026-03-26","","test_soma","",""
+"","0","test_erro","","2026-03-26","failed","2026-03-26","","test_soma","",""
+"","1","test_soma_maior_positivo","","2026-03-26","passed","2026-03-26","","test_soma","",""
+"","0","test_soma_negativa","","2026-03-26","passed","2026-03-26","","test_soma","",""
+"","0","test_soma_maior_negativo","","2026-03-26","passed","2026-03-26","","test_soma","",""

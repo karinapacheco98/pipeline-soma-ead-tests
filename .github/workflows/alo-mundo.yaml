@@ -15,4 +15,4 @@ jobs:
     steps:
       # passo 1: exibe uma mensagem de alô mundo
       - name: Exibir Alô Mundo
-        run: echo "Alô Mundo!"
+        run: print("Olá, Mundo!")

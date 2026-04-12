@@ -3,7 +3,11 @@ name: Alô Mundo
 on:
   # dispara o worflow manualmente
   workflow_dispatch:
-
+    inputs:
+          motivo:
+            description: 'Motivo da execução'
+            required: false
+            default: 'Teste manual'
 # define os jobs a serem executados
 jobs:
   # define o job alo

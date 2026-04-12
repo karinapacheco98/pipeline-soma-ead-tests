@@ -17,6 +17,9 @@ jobs:
 
     # define os passos a serem executados no job
     steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
       # passo 1: exibe uma mensagem de alô mundo
       - name: Exibir Alô Mundo
-        run: print("Olá, Mundo!")
+        run: echo "Olá mundo"

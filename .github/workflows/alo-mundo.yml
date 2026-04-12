@@ -1,0 +1,18 @@
+name: Alô Mundo
+
+on:
+  # dispara o worflow manualmente
+  workflow_dispatch:
+
+# define os jobs a serem executados
+jobs:
+  # define o job alo
+  alo:
+    # define o ambiente de execução do job
+    runs-on: ubuntu-latest
+
+    # define os passos a serem executados no job
+    steps:
+      # passo 1: exibe uma mensagem de alô mundo
+      - name: Exibir Alô Mundo
+        run: echo "Alô Mundo!"
